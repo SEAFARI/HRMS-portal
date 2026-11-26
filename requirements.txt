@@ -5,3 +5,4 @@ pandas
 fpdf2
 matplotlib
 langchain-groq
+psycopg[binary]
