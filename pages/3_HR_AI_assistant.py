@@ -20,7 +20,7 @@ else:
     
 if st.button("Generate Summary"):
     os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
-    llm = ChatGroq(model="llama-3.1-8b-instant")
+    llm = ChatGroq(model="openai/gpt-oss-20b")
     
     with st.spinner("AI crew is generating the summary..."):
         try:
